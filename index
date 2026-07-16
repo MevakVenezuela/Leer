@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Reflexión</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px 20px;
+    background:linear-gradient(135deg,#1e293b,#334155);
+    font-family:'Poppins',sans-serif;
+}
+
+.contenedor{
+    max-width:900px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:25px;
+    padding:50px;
+    color:#f8fafc;
+    box-shadow:0 15px 40px rgba(0,0,0,0.35);
+}
+
+h1{
+    font-family:'Playfair Display',serif;
+    text-align:center;
+    font-size:2.8rem;
+    margin-bottom:30px;
+    color:#ffffff;
+}
+
+p{
+    font-size:1.15rem;
+    line-height:2;
+    margin-bottom:25px;
+    text-align:justify;
+}
+
+.frase{
+    text-align:center;
+    font-style:italic;
+    font-size:1.3rem;
+    margin-top:30px;
+    color:#cbd5e1;
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1>La fuerza que nadie ve</h1>
+
+<p>
+Hay momentos en los que sentimos que nos va a ganar la ansiedad, y nos han enseñado que tenemos que mantener un estilo de vida determinado, no demostrar que estamos mal. Pero lo que callamos va mucho más allá de esa fuerza y esa sonrisa que queremos transmitir.
+</p>
+
+<p>
+Muchas veces se nos acaba la energía para seguir. Nos sumergimos en pensamientos e inquietudes, a veces innecesarias, que terminan ocupando más espacio del que deberían. Cargamos preocupaciones en silencio, intentamos seguir adelante como si nada pasara y hacemos todo lo posible por mantenernos firmes, incluso cuando por dentro sentimos que estamos librando una batalla que nadie ve.
+</p>
+
+<p>
+Pero no debemos aislar a las personas ni aislarnos nosotros, porque muchas veces esa fuerza llega precisamente de quienes nos rodean. Una palabra, un gesto, una conversación o simplemente el hecho de saber que alguien está ahí puede marcar una gran diferencia. Porque, aunque intentemos ser fuertes todo el tiempo, también necesitamos apoyo, comprensión y momentos en los que podamos bajar la guardia sin sentir que estamos fallando.
+</p>
+
+<p>
+Al final, ser fuerte no significa no sentir, no llorar o no tener miedo. También significa seguir adelante aun cuando la mente esté llena de dudas, aprender a pedir ayuda cuando sea necesario y reconocer que, detrás de cada sonrisa, también existen días difíciles que merecen ser escuchados.
+</p>
+
+<div class="frase">
+"Todos llevamos batallas silenciosas. Ser escuchado también es una forma de sanar."
+</div>
+
+</div>
+
+</body>
+</html>
